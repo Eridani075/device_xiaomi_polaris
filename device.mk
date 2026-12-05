@@ -104,3 +104,7 @@ PRODUCT_SOONG_NAMESPACES += \
 # WiFi
 PRODUCT_PACKAGES += \
     TargetWifiOverlay
+
+# Kernel
+PRODUCT_PACKAGES += \
+    kernel

@@ -1,2 +1,18 @@
 soong_namespace {
 }
+
+uwu_kernel {
+    name: "kernel",
+    kernel_dir: "kernel/xiaomi/sdm845",
+    kernel_arch: "arm64",
+    image_name: "Image.gz-dtb",
+    clang_version: "clang-r563880c",
+
+    config: {
+        defconfig: "vendor/sdm845-perf_defconfig",
+        fragments: [
+            "vendor/xiaomi/sdm845-common.config",
+            "vendor/xiaomi/polaris.config",
+        ],
+    },
+}
