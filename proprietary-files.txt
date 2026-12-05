@@ -231,11 +231,6 @@ vendor/lib64/hw/android.hardware.keymaster@3.0-impl-qti.so
 vendor/firmware/libpn553_rec.so
 vendor/lib/libpn553_fw.so
 
-# Secure element
-vendor/bin/hw/vendor.qti.secure_element@1.0-service
-vendor/etc/init/vendor.qti.secure_element@1.0-service.rc
-vendor/lib64/hw/android.hardware.secure_element@1.0-impl.so
-
 # Sensors
 vendor/lib64/libnotifyaudiohal.so
 vendor/lib64/libultrasound.so
