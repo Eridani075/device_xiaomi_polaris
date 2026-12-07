@@ -7,13 +7,16 @@
 UWU_DEVICE_TYPE := phone
 UWU_SUPPORTS_TELEPHONY := true
 UWU_MAINTAINER := 0x70B4E93
+PRODUCT_NO_CAMERA := true
 $(call inherit-product, vendor/uwu/config/common.mk)
 
 # Inherit polaris device configuration
 $(call inherit-product, device/xiaomi/polaris/device.mk)
 
 TARGET_BOOT_ANIMATION_RES := 1080
-TARGET_BUILD_APERTURE_CAMERA := false
+
+PRODUCT_PACKAGES += \
+    GrapheneCamera
 
 PRODUCT_NAME := uwu_polaris
 PRODUCT_DEVICE := polaris
